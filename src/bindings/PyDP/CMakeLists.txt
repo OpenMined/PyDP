@@ -3,7 +3,7 @@ include(FetchContent)
 FetchContent_Declare(
   google_dp
   GIT_REPOSITORY https://github.com/google/differential-privacy.git
-  GIT_TAG        8f1b6f94bd0dfc889334b815f920a0e6c3074291 # Dec 17, 2026
+  GIT_TAG        8f1b6f94bd0dfc889334b815f920a0e6c3074291  #  Dec 17, 2026
 )
 
 FetchContent_MakeAvailable(google_dp)
